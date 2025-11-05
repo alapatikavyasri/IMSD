@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h6>enter name:<input type="text" id="data"></h6>
+  <p> select gender
+  <select id="gender">
+    <option>female</option>
+    <option>male</option>
+    <option>others</option>
+  </select>
+  </p>
+  <button onclick="age()">enter age:</button>
+  <button onclick="data()">data:</button>
+  <script>
+    var year
+     function age()
+     {
+        year = prompt("enter age");
+     }
+     function data()
+     {
+        name=document.getElementById("data").value;
+        number=document.getElementById("gender").value;
+        document.write(name+"<br>"+number+"<br>"+year+"<br>")
+     }
+  </script>
+</body>
+</html>

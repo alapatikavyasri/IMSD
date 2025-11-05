@@ -1,0 +1,25 @@
+<html>
+<head>
+  <style>
+    body::before {
+      content: "";
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 100vw;
+      height: 100vh;
+      background-image: url('https://images.pexels.com/photos/56866/garden-rose-red-pink-56866.jpeg');
+      background-size: cover;
+      background-position: center 50%;
+      background-repeat: no-repeat;
+      transform: translate(-50%, -50%) rotate(10deg); /* rotates only the image */
+      z-index: -1; /* keeps image behind content */
+    }
+  </style>
+</head>
+<body>
+  <h2>Scroll to see the rotated fixed background image</h2>
+  <p>Keep scrolling to test the fixed background effect.</p>
+  <div style="height:1500px;"></div>
+</body>
+</html>

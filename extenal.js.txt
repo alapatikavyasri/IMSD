@@ -1,0 +1,4 @@
+function extenal()
+{
+document.write("welcome to internal javascrpit");
+}

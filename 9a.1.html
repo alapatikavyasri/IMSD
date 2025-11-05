@@ -1,0 +1,19 @@
+
+<html>
+<body>
+<input id="n">
+<button onclick="f()">Factorial</button>
+<p id="o"></p>
+<script>
+function f(){
+ var a = parseInt(prompt("Enter a number"));
+  var f = 1;
+  for (var b = 1; b <= a; b++) {
+    f *= b;
+  }
+  document.write("Factorial = " + f);
+}
+fac();
+</script>
+</body>
+</html>

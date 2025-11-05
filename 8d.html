@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+let obj={name:"John",age:20,city:"NY"}
+for(let k in obj)
+ document.write(k+":"+obj[k]+" ")
+Object.keys(obj).forEach(x=>document.write(x+":"+obj[x]+" "))
+for(let v of Object.values(obj)) document.write(v+" ")
+</script>
+</body>
+</html>
